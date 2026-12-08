@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>İBS Tekstil — Modern Pantolon</title>
+  <meta name="description" content="İBS Tekstil: Türkiye'de üretilen, kalıbı özenle çalışılmış modern pantolonlar." />
+  <meta name="theme-color" content="#faf9f7" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151515'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='24' fill='white' text-anchor='middle'%3EİBS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <button class="skip-link" type="button" onclick="document.getElementById('main').focus()">İçeriğe geç</button>
+
+  <header id="site-header"></header>
+  <main id="main" tabindex="-1"></main>
+  <footer id="site-footer"></footer>
+
+  <div id="cart-drawer"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <noscript><p style="padding:24px">Bu siteyi görüntülemek için JavaScript'i etkinleştirin.</p></noscript>
+
+  <!-- Yükleme sırası önemlidir: önce ayarlar ve yardımcılar, sonra veri, bileşenler, sayfalar ve en son uygulama. -->
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/store/cart.js"></script>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/components/pantsImage.js"></script>
+  <script src="js/components/productMedia.js"></script>
+  <script src="js/components/productCard.js"></script>
+  <script src="js/components/cartLine.js"></script>
+  <script src="js/components/header.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/components/cartDrawer.js"></script>
+  <script src="js/components/factory.js"></script>
+  <script src="js/components/whatsappFab.js"></script>
+
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/collection.js"></script>
+  <script src="js/pages/product.js"></script>
+  <script src="js/pages/checkout.js"></script>
+  <script src="js/pages/orderSuccess.js"></script>
+  <script src="js/pages/about.js"></script>
+  <script src="js/pages/contact.js"></script>
+  <script src="js/pages/store.js"></script>
+  <script src="js/pages/notFound.js"></script>
+
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Ürün fotoğraflarını bu klasöre koyun.
+
+Önerilen dosya adı : <ürün-slug>-<renk>-<sıra>.jpg
+Örnek             : atlas-slim-fit-chino-lacivert-1.jpg
+Önerilen boyut    : dikey 4:5 oran, en az 1200 x 1500 piksel, açık / düz fon
+Format            : .jpg veya .webp (dosya başına ~300 KB altı idealdir)
+
+Sonra js/data/products.js içinde ilgili ürünün `images` alanına ekleyin
+ve js/config.js içinde collectionLive: true yapın.
+
+ÖNEMLİ (GitHub Pages): Sunucu büyük/küçük harfe duyarlıdır.
+Dosya adlarını küçük harf, Türkçe karaktersiz ve boşluksuz yazın
+(Atlas-Lacivert-1.JPG değil, atlas-lacivert-1.jpg) ve products.js'te birebir aynı yazın.
