@@ -83,7 +83,7 @@
     },
 
     setTitle(title) {
-      document.title = title ? `${title} — ${IBS.config.brand}` : `${IBS.config.brand} — Modern Pantolon`;
+      document.title = title ? `${title} — ${IBS.config.brand}` : `${IBS.config.brand} | 25 Yıllık Pantolon Üretimi · Adarman Mağazası Merter / İstanbul`;
     },
 
     /** Ekranın altında kısa bilgi mesajı gösterir. */
