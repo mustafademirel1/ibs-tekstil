@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mustafademirel1.github.io/ibs-tekstil/sitemap.xml
+Sitemap: https://ibstekstil.com/sitemap.xml
