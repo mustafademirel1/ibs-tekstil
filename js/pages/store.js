@@ -13,7 +13,7 @@
       <section class="container page-head">
         <p class="eyebrow">Satış Noktası</p>
         <h1>${store.name} Mağazası</h1>
-        <p class="lead">İBS Tekstil ürünlerini yerinde inceleyip deneyebileceğiniz ve satın alabileceğiniz satış noktamız. Uzaktan sipariş için WhatsApp hattımızı da kullanabilirsiniz.</p>
+        <p class="lead">İBS Tekstil ürünlerini yerinde yakından inceleyebileceğiniz ve satın alabileceğiniz satış noktamız. Uzaktan sipariş için WhatsApp hattımızı da kullanabilirsiniz.</p>
       </section>
 
       <section class="container store-notices">
@@ -79,9 +79,9 @@
           <div class="section__head"><h2>Mağazada sizi neler bekliyor?</h2></div>
           <div class="values-grid">
             <div class="value"><span class="value__n">01</span><h3>Tüm koleksiyon</h3><p class="muted">Sitemizde gördüğünüz tüm modelleri ve renkleri yerinde inceleyin.</p></div>
-            <div class="value"><span class="value__n">02</span><h3>Prova imkânı</h3><p class="muted">Kabinlerimizde dilediğiniz bedeni deneyerek size en uygun kalıbı bulun.</p></div>
-            <div class="value"><span class="value__n">03</span><h3>Beden danışmanlığı</h3><p class="muted">Ekibimiz kalıp ve beden seçiminde size yardımcı olur.</p></div>
-            <div class="value"><span class="value__n">04</span><h3>Paça ayarı</h3><p class="muted">Pantolonunuzun boyunu mağazada ölçtürüp ayarlatabilirsiniz.</p></div>
+            <div class="value"><span class="value__n">02</span><h3>WhatsApp ile sipariş</h3><p class="muted">Mağazaya gelemiyorsanız beğendiğiniz modeli WhatsApp hattımızdan kolayca sipariş edebilirsiniz.</p></div>
+            <div class="value"><span class="value__n">03</span><h3>Merter'in merkezinde</h3><p class="muted">M. Nesih Mah. Kasım Sok.'taki mağazamıza kolayca ulaşabilirsiniz.</p></div>
+            <div class="value"><span class="value__n">04</span><h3>Üreticiden doğrudan</h3><p class="muted">Ürünlerimiz kendi fabrikamızda üretilir ve aracısız olarak mağazamıza gelir.</p></div>
           </div>
         </div>
       </section>

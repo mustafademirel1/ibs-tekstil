@@ -30,11 +30,25 @@ IBS.config = {
   // Fabrika (üretim tesisi) — perakende satış YAPILMAZ
   factory: {
     title: 'İBS Tekstil Üretim Tesisi (Fabrika)',
-    image: 'images/ibs-fabrika.jpg',
+    image: 'images/fabrika-buyuk.jpg',
+    // Ana sayfanın en üstündeki büyük fotoğraf. Yeni fabrika fotoğrafı gelince
+    // images/ klasörüne koyup bu yolu değiştirmeniz yeterli (ör. 'images/fabrika-buyuk.jpg').
+    heroImage: 'images/fabrika-buyuk.jpg',
     imageAlt: 'İBS Tekstil üretim tesisi binası',
     notice: 'İBS Tekstil bir üretim ve fabrika kuruluşudur. Bu tesisten doğrudan perakende satış yapılmamaktadır.',
     storeNotice: 'Mağaza alışverişleri ve ürün incelemeleri Merter, İstanbul\'daki ADARMAN mağazamızda gerçekleştirilmektedir.',
     orderNotice: 'Bu siteden WhatsApp yoluyla sipariş alınır.',
+  },
+
+  // Yeni sezondan ilk bakış (koleksiyon açılana kadar ana sayfa ve Koleksiyon'da gösterilir)
+  preview: {
+    title: 'Lacivert Kumaş Pantolon',
+    text: 'Düz kesim, ütü izli, temiz bel detayı. Yeni sezonun ilk modellerinden.',
+    photos: [
+      { src: 'images/products/lacivert-kumas-on.jpg', alt: 'Lacivert kumaş pantolon önden görünüm' },
+      { src: 'images/products/lacivert-kumas-detay.jpg', alt: 'Lacivert kumaş pantolon bel ve cep detayı' },
+      { src: 'images/products/lacivert-kumas-arka.jpg', alt: 'Lacivert kumaş pantolon arkadan görünüm' },
+    ],
   },
 
   // WhatsApp sipariş hattı (uluslararası biçimde, başında + ve 0 olmadan)

@@ -6,8 +6,7 @@
       { q: 'Siparişim ne zaman kargoya verilir?', a: 'Siparişler 1–3 iş günü içinde kargoya teslim edilir. Kargo takip numarası e-posta ve SMS ile iletilir.' },
       { q: 'İade ve değişim nasıl yapılır?', a: 'Teslimattan itibaren 14 gün içinde, etiketi sökülmemiş ürünleri ücretsiz olarak iade edebilir veya beden değişimi yapabilirsiniz.' },
       { q: 'Nasıl sipariş verebilirim?', a: 'Bu siteden WhatsApp yoluyla sipariş alınır. ' + IBS.config.whatsapp.display + ' numaralı WhatsApp hattımıza model, renk, beden ve adet bilgisiyle yazmanız yeterli. Ödeme ve kargo detayları WhatsApp üzerinden teyit edilir.' },
-      { q: 'Ürünleri yerinde inceleyebilir miyim?', a: 'Evet. Tüm modellerimizi Merter, İstanbul\'daki Adarman mağazamızda inceleyip deneyebilirsiniz. Fabrikamızda perakende satış yapılmamaktadır.' },
-      { q: 'Bedenimi nasıl seçmeliyim?', a: 'Bel bedenlerimiz 28–38, harf bedenlerimiz S–XL arasındadır. Beden tablosunu WhatsApp hattımızdan isteyebilir ya da Adarman mağazamızda deneyerek seçebilirsiniz. İki beden arasında kaldıysanız bir büyük bedeni öneririz.' },
+      { q: 'Ürünleri yerinde inceleyebilir miyim?', a: 'Evet. Tüm modellerimizi Merter, İstanbul\'daki Adarman mağazamızda yakından inceleyebilirsiniz. Fabrikamızda perakende satış yapılmamaktadır.' },
     ];
 
     return {
@@ -26,7 +25,7 @@
             <div class="field span-2">
               <label for="c-topic">Konu</label>
               <select class="input select" id="c-topic">
-                <option>Yeni sipariş</option><option>Sipariş durumu</option><option>İade / Değişim</option><option>Beden danışmanlığı</option><option>Diğer</option>
+                <option>Yeni sipariş</option><option>Sipariş durumu</option><option>İade / Değişim</option><option>Diğer</option>
               </select>
             </div>
             <div class="field span-2"><label for="c-msg">Mesajınız</label><textarea class="input" id="c-msg" rows="5" required minlength="10"></textarea></div>

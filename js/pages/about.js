@@ -47,7 +47,7 @@
 
       <section class="section">
         <div class="container cta">
-          <h2>Size uygun kalıbı yerinde deneyin</h2>
+          <h2>Ürünlerimizi yerinde inceleyin</h2>
           <a class="btn btn--primary btn--lg" href="#/magaza">${IBS.config.store.cta}</a>
         </div>
       </section>`,

@@ -122,7 +122,7 @@
 
             <div class="field">
               <label for="note">Sipariş Notu (isteğe bağlı)</label>
-              <textarea class="input" id="note" name="note" rows="2" placeholder="Örn. paça boyu, teslimat saati">${v('note')}</textarea>
+              <textarea class="input" id="note" name="note" rows="2" placeholder="Örn. teslimat saati, ek notunuz">${v('note')}</textarea>
             </div>
 
             <button type="submit" class="btn btn--whatsapp btn--lg btn--block form-submit">${IBS.icons.whatsapp} Siparişi WhatsApp ile Gönder</button>

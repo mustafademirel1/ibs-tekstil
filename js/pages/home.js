@@ -2,8 +2,8 @@
 (function (IBS) {
   IBS.pages.home = function () {
     IBS.utils.setTitle();
-    const { productCard, productMediaHTML } = IBS.components;
-    const { getProductById, getFeatured } = IBS.data;
+    const { productCard } = IBS.components;
+    const { getFeatured } = IBS.data;
     const { config, utils, icons } = IBS;
     const live = config.collectionLive;
     const waInfo = utils.whatsappUrl('Merhaba, İBS Tekstil ürünleri hakkında bilgi almak istiyorum.');
@@ -21,35 +21,6 @@
       { n: '03', t: 'Kesim & Dikim', d: 'Kesimden dikime tüm üretim, kendi tesisimizde usta ekibimiz tarafından yapılır.' },
       { n: '04', t: 'Kalite Kontrol', d: 'Her pantolon ölçü, dikiş ve ütü kontrolünden geçtikten sonra paketlenir.' },
     ];
-
-    // Hero sağ alan: koleksiyon yayındaysa ürün görselleri, değilse marka kutuları
-    const heroVisual = live
-      ? [
-          { p: getProductById('p01'), color: 0, cls: 'hero__tile--tall', tint: '#ece7df' },
-          { p: getProductById('p03'), color: 0, cls: '', tint: '#e5e7ea' },
-          { p: getProductById('p06'), color: 1, cls: '', tint: '#e9e3da' },
-        ].filter((t) => t.p).map(({ p, color, cls, tint }) => `
-          <a class="hero__tile ${cls}" style="--tint:${tint}" href="#/urun/${p.slug}?renk=${encodeURIComponent(p.colors[color].name)}">
-            ${productMediaHTML(p, p.colors[color], { label: p.name })}
-            <span class="hero__tile-label">${p.name}</span>
-          </a>`).join('')
-      : `
-          <div class="hero__tile hero__tile--tall brand-tile brand-tile--dark">
-            <span class="brand-tile__eyebrow">Tecrübe</span>
-            <strong class="brand-tile__big">25</strong>
-            <span class="brand-tile__text">yıllık tekstil ve<br />pantolon üretim tecrübesi</span>
-            <span class="brand-tile__foot">İBS TEKSTİL</span>
-          </div>
-          <a class="hero__tile brand-tile" href="#/hakkimizda" style="--tint:#ece7df">
-            <span class="brand-tile__icon">${icons.ruler}</span>
-            <strong>Usta kalıp</strong>
-            <span class="brand-tile__text">Kalıp ustalığı ve kumaş bilgisiyle zamansız çizgiler.</span>
-          </a>
-          <a class="hero__tile brand-tile" href="#/magaza" style="--tint:#e5e7ea">
-            <span class="brand-tile__icon">${icons.store}</span>
-            <strong>Adarman Mağazası</strong>
-            <span class="brand-tile__text">Merter / İstanbul<br />Hafta içi 08:00 – 19:00</span>
-          </a>`;
 
     const productsSection = live
       ? `
@@ -78,14 +49,14 @@
 
     return {
       html: `
-      <section class="hero">
+      <section class="hero hero--photo" style="background-image:url('${config.factory.heroImage}')" aria-label="${utils.escapeHtml(config.factory.title)}">
         <div class="container hero__inner">
           <div class="hero__text">
-            <p class="eyebrow">Pantolon üretiminde uzman · Merter / İstanbul</p>
+            <p class="eyebrow">25 yıllık pantolon üreticisi · Merter / İstanbul</p>
             <h1>Usta kalıp, gerçek kalite: 25 yıllık İBS Tekstil farkıyla tanışın.</h1>
             <p class="lead">Türkiye'de, kendi tesisimizde üretilen, kalıbı özenle çalışılmış pantolonlar. Tek ürün, tek odak: mükemmel oturuş.</p>
             <div class="hero__actions">
-              <a class="btn btn--primary btn--lg" href="#/magaza">${config.store.cta} ${icons.arrowRight}</a>
+              <a class="btn btn--light btn--lg" href="#/magaza">${config.store.cta} ${icons.arrowRight}</a>
               <a class="btn btn--whatsapp btn--lg" href="${waInfo}" target="_blank" rel="noopener">${icons.whatsapp} WhatsApp ile Bilgi Al</a>
             </div>
             <dl class="hero__stats">
@@ -94,8 +65,8 @@
               <div><dt>Merter</dt><dd>Adarman Mağazası</dd></div>
             </dl>
           </div>
-          <div class="hero__visual${live ? '' : ' hero__visual--brand'}">${heroVisual}</div>
         </div>
+        <span class="hero__caption">${utils.escapeHtml(config.factory.title)}</span>
       </section>
 
       <section class="usp" aria-label="Neden İBS Tekstil">
@@ -107,6 +78,8 @@
             </div>`).join('')}
         </div>
       </section>
+
+      ${live ? "" : IBS.components.previewHTML()}
 
       ${productsSection}
 

@@ -12,7 +12,7 @@
     const { config, utils, icons } = IBS;
     const { store, whatsapp } = config;
     const waMsg = 'Merhaba, İBS Tekstil yeni sezon koleksiyonu hakkında bilgi almak istiyorum.';
-    const categories = ['Chino', 'Kumaş Pantolon', 'Geniş Paça', 'Pileli', 'Denim', 'Keten', 'Kargo', 'Jogger'];
+    const categories = ['Chino', 'Kumaş Pantolon', 'Geniş Paça', 'Pileli', 'Keten', 'Jogger'];
 
     return {
       html: `
@@ -21,7 +21,7 @@
           <div class="coming-soon__text">
             <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Koleksiyon · Yeni Sezon</p>
             <h1>Yeni Sezon Koleksiyonumuz Çok Yakında Yayında</h1>
-            <p class="lead">25 yıllık üretim tecrübemizle hazırladığımız yeni modellerimizin çekimleri sürüyor. Koleksiyon yayına girene kadar model, beden, renk ve fiyat bilgisi için bize WhatsApp veya iletişim kanallarımızdan ulaşabilirsiniz.</p>
+            <p class="lead">25 yıllık üretim tecrübemizle hazırladığımız yeni modellerimizin çekimleri sürüyor. Koleksiyon yayına girene kadar model, renk ve fiyat bilgisi için bize WhatsApp veya iletişim kanallarımızdan ulaşabilirsiniz.</p>
             <div class="coming-soon__actions">
               <a class="btn btn--whatsapp btn--lg" href="${utils.whatsappUrl(waMsg)}" target="_blank" rel="noopener">${icons.whatsapp} WhatsApp ile Bilgi Al</a>
               <a class="btn btn--ghost btn--lg" href="#/iletisim">${icons.mail} İletişime Geç</a>
@@ -41,6 +41,8 @@
         </div>
       </section>
 
+      ${IBS.components.previewHTML()}
+
       <section class="section section--alt">
         <div class="container">
           <div class="section__head"><div><p class="eyebrow">Şimdiden ulaşın</p><h2>Koleksiyon yayına girene kadar</h2></div></div>
@@ -48,7 +50,7 @@
             <div class="info-card info-card--wa">
               <span class="info-card__icon">${icons.whatsapp}</span>
               <h3>WhatsApp</h3>
-              <p class="muted">Model, beden ve fiyat bilgisi alın; siparişinizi WhatsApp üzerinden verin.</p>
+              <p class="muted">Model ve fiyat bilgisi alın; siparişinizi WhatsApp üzerinden verin.</p>
               <a class="text-link" href="${utils.whatsappUrl(waMsg)}" target="_blank" rel="noopener">${whatsapp.display}</a>
             </div>
             <div class="info-card">
